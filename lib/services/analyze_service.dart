@@ -15,7 +15,7 @@ class AnalyzeService {
   ) async {
     final request = http.MultipartRequest(
       'POST',
-      Uri.parse("http://10.0.2.2:8000/analyze/feedback"),
+      Uri.parse("$baseUrl/analyze/feedback"),
     );
     request.headers['Authorization'] = 'Bearer $token';
     request.headers['Accept'] = 'application/json';
