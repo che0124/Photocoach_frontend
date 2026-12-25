@@ -1,3 +1,4 @@
+import '../config.dart';
 // 所有的provider都統一在這裡管理
 
 import 'package:photo_coach/controllers/user_pref_controller.dart';
@@ -16,8 +17,7 @@ import '../services/gallery_service.dart';
 import '../services/user_pref_service.dart';
 import '../services/learning_record_service.dart';
 
-const String _baseUrl = 'http://10.0.2.2:8000';  
-// const String _baseUrl = 'https://photocoach-api-444316056067.asia-east1.run.app';
+const String _baseUrl = apiBaseUrl;
 
 final List<SingleChildWidget> appProviders = [
   // 1. 提供 AuthController（有 token）
